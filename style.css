@@ -1,0 +1,152 @@
+/* style.css — یک فایل CSS واحد برای تمام صفحات
+   طراحی: نئونی، گلاس‌موریسم، تم تاریک، تمام متون فارسی و راست به چپ
+*/
+
+/* متغیرهای طراحی (قابل تغییر برای تغییر رنگ‌های نئون) */
+:root{
+  --bg:#06060a;
+  --card: rgba(255,255,255,0.04);
+  --glass: rgba(255,255,255,0.03);
+  --glass-strong: rgba(255,255,255,0.06);
+  --text:#e9e8ee;
+  --muted:#bdb8c6;
+
+  /* نئون‌ها — می‌توانید این‌ها را تغییر دهید */
+  --neon-pink: #ff3ca6;
+  --neon-cyan: #16f6ff;
+  --neon-purple: #9b5cff;
+
+  --accent: var(--neon-purple);
+  --radius: 14px;
+  --container:1200px;
+  --glass-blur: 8px;
+  --transition: 200ms ease;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: "Vazirmatn", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg, #020205 0%, #0b0b12 100%);
+  color:var(--text);
+  direction:rtl;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.6;
+}
+
+.container{
+  max-width:var(--container);
+  margin:0 auto;
+  padding:20px;
+}
+
+/* Utility */
+a{color:inherit;text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;border:1px solid transparent;cursor:pointer;font-weight:600}
+.btn.primary{background:linear-gradient(90deg,var(--neon-purple),var(--neon-pink));color:#fff;box-shadow:0 6px 30px rgba(155,92,255,0.12), 0 0 18px rgba(255,60,166,0.06);}
+.btn.outline{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--text)}
+
+/* Glassmorphism card */
+.glass{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border: 1px solid rgba(255,255,255,0.04);
+  border-radius: var(--radius);
+  backdrop-filter: blur(var(--glass-blur));
+  padding:16px;
+  box-shadow: 0 6px 30px rgba(0,0,0,0.6);
+}
+
+/* Header */
+.site-header{
+  padding:18px 0 8px;
+  position:sticky;
+  top:0;
+  z-index:60;
+  background: linear-gradient(180deg, rgba(0,0,0,0.55), rgba(0,0,0,0.35));
+  border-bottom:1px solid rgba(255,255,255,0.02);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{height:40px}
+.brand-text{font-weight:800;font-size:1.1rem;color:var(--text)}
+.main-nav{display:flex;gap:18px;align-items:center}
+.main-nav a{color:var(--muted);padding:8px;border-radius:8px}
+.main-nav a[aria-current="page"]{color:var(--text);box-shadow: inset 0 -2px 0 var(--neon-purple)}
+.header-actions{display:flex;align-items:center;gap:12px}
+.icon-btn{background:transparent;border:0;color:var(--muted);font-size:1.1rem;cursor:pointer}
+.cart-btn{background:linear-gradient(90deg,var(--neon-cyan),var(--neon-pink));padding:8px 12px;border-radius:12px;color:#05050a;font-weight:700}
+.cart-count{background:rgba(255,255,255,0.9);padding:2px 8px;border-radius:999px;margin-right:8px}
+
+/* Hero */
+.hero{display:flex;gap:20px;align-items:center;padding:40px 0}
+.hero-left{flex:1}
+.hero-title{font-size:2rem;margin:0 0 8px;color:var(--text);text-shadow:0 4px 30px rgba(155,92,255,0.12)}
+.hero-sub{color:var(--muted);margin:0 0 18px}
+.hero-cta{display:flex;gap:12px;margin-bottom:18px}
+.features{display:flex;gap:18px;color:var(--muted);font-size:0.95rem}
+.hero-right{width:360px;display:flex;justify-content:center}
+.hero-card{position:relative;width:320px;height:420px;display:flex;align-items:center;justify-content:center;padding:20px}
+.hero-image{width:240px;height:320px;object-fit:contain;filter:drop-shadow(0 10px 30px rgba(155,92,255,0.12))}
+.hero-badge{position:absolute;left:16px;top:16px;padding:8px 12px;border-radius:999px;color:#fff;font-weight:700;box-shadow:0 8px 30px rgba(255,60,166,0.12)}
+.neon-pink{background:linear-gradient(90deg,var(--neon-pink),#ff7ab8);}
+
+/* Sections */
+.section{margin:28px 0}
+.section-title{font-size:1.25rem;margin:8px 0 16px;color:var(--neon-cyan);text-shadow:0 6px 30px rgba(22,246,255,0.04)}
+
+/* Grid layouts */
+.grid{display:grid;gap:18px}
+.grid-4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.product-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;padding:14px;position:relative;overflow:hidden;transition:transform var(--transition);border:1px solid rgba(255,255,255,0.03)}
+.product-card:hover{transform:translateY(-8px);box-shadow:0 20px 60px rgba(0,0,0,0.6)}
+.product-thumb{width:100%;height:220px;object-fit:cover;border-radius:8px;display:block;margin-bottom:12px}
+.product-meta{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.product-title{font-weight:700;color:var(--text);margin:0}
+.product-price{font-weight:800;color:var(--neon-pink)}
+.product-actions{display:flex;gap:8px;justify-content:flex-start;margin-top:12px}
+
+/* Product detail */
+.product-detail{display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:start}
+@media (max-width:900px){ .product-detail{grid-template-columns:1fr; } }
+
+.product-gallery{background:var(--glass);padding:12px;border-radius:12px}
+.gallery-main{width:100%;height:420px;object-fit:contain;border-radius:10px}
+.gallery-thumbs{display:flex;gap:8px;margin-top:10px;overflow:auto}
+.gallery-thumbs img{width:64px;height:64px;object-fit:cover;border-radius:8px;border:2px solid transparent;cursor:pointer}
+.gallery-thumbs img.active{border-color:var(--neon-cyan);box-shadow:0 6px 24px rgba(22,246,255,0.06)}
+
+/* Cart page */
+.cart-page{display:grid;grid-template-columns:1fr 320px;gap:20px}
+@media (max-width:900px){ .cart-page{grid-template-columns:1fr; } }
+.cart-items-list{display:flex;flex-direction:column;gap:12px}
+.cart-item{display:flex;gap:12px;align-items:center;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+.cart-item img{width:88px;height:88px;object-fit:cover;border-radius:8px}
+.cart-item .meta{flex:1}
+.qty-controls{display:flex;align-items:center;gap:8px}
+.qty-btn{background:transparent;border:1px solid rgba(255,255,255,0.04);width:32px;height:32px;border-radius:8px;cursor:pointer}
+
+/* Checkout */
+.checkout-grid{display:grid;grid-template-columns:1fr 360px;gap:20px}
+@media (max-width:900px){ .checkout-grid{grid-template-columns:1fr; } }
+.checkout-form label{display:block;margin-bottom:12px}
+.checkout-form input, .checkout-form textarea, .searchbar input, select{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text)}
+.form-actions{display:flex;gap:12px;margin-top:10px}
+
+/* Footer */
+.site-footer{padding:28px 0;border-top:1px solid rgba(255,255,255,0.02);margin-top:40px}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.footer-about p{color:var(--muted);margin:6px 0}
+
+/* Responsive (mobile-first adjustments already) */
+@media (max-width:700px){
+  .hero{flex-direction:column}
+  .hero-right{width:100%}
+  .hero-card{width:100%;height:auto;padding:20px}
+  .hero-image{width:180px;height:260px}
+  .grid-4{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+}
+
+/* Small visual helper for neon glow (can be toggled in docs) */
+.neon-glow{box-shadow:0 12px 48px rgba(155,92,255,0.12), 0 0 30px rgba(255,60,166,0.06)}

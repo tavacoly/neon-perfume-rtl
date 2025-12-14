@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <defs>
+    <linearGradient id="g5" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#FFF5E6"/>
+      <stop offset="1" stop-color="#FFE0B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g5)"/>
+  <g transform="translate(140,140)">
+    <rect x="120" y="50" rx="60" ry="60" width="520" height="700" fill="#fff" stroke="#F7E3CD" stroke-width="8"/>
+    <rect x="360" y="30" width="80" height="36" rx="6" fill="#FFD29A"/>
+    <text x="380" y="420" font-size="44" text-anchor="middle" fill="#6b4f4f" font-family="Vazirmatn, Arial">ادکلن گل یاس</text>
+  </g>
+</svg>

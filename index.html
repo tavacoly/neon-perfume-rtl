@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>عطرینه — فروشگاه عطر لوکس</title>
+  <meta name="description" content="عطرینه، فروشگاه عطر لوکس ایرانی — مجموعه‌ای از عطرهای برتر با طراحی شیشه‌ای، نورنهانی و تجربه خرید مدرن. قابل میزبانی در GitHub Pages و آماده برای عرضه در RastaChina." />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="عطرینه — صفحه اصلی">
+        <img src="assets/images/logo.svg" alt="لوگو عطرینه" class="logo">
+        <span class="brand-text">عطرینه</span>
+      </a>
+
+      <nav class="main-nav" role="navigation" aria-label="منوی اصلی">
+        <a href="index.html">خانه</a>
+        <a href="products.html">فروشگاه</a>
+        <a href="about.html">درباره ما</a>
+        <a href="contact.html">تماس</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="searchToggle" class="icon-btn" aria-label="جستجو">🔍</button>
+        <a class="cart-btn" href="cart.html" aria-label="سبد خرید">
+          🛒 <span id="cartCount" class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero container">
+      <div class="hero-left">
+        <h1 class="hero-title">عطرهای لوکس با جلوهٔ نئونی</h1>
+        <p class="hero-sub">شیشه‌های هنری، رایحه‌های ماندگار — انتخابی ویژه برای سلیقهٔ ایرانی</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="products.html">مشاهده مجموعه</a>
+          <a class="btn outline" href="about.html">داستان برند</a>
+        </div>
+        <div class="features">
+          <div><strong>ارسال سریع</strong> در ایران</div>
+          <div><strong>پرداخت امن</strong> (شبیه‌سازی)</div>
+          <div><strong>بسته‌بندی هدیه</strong> لوکس</div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <!-- نمای برجسته محصول -->
+        <div class="hero-card glass">
+          <img src="assets/images/perfume-hero.svg" alt="عطر لوکس شیشه‌ای" class="hero-image">
+          <div class="hero-badge neon-pink">پرفروش</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="container main-content">
+    <!-- Featured perfumes -->
+    <section class="section" id="featuredSection">
+      <h2 class="section-title">محصولات منتخب</h2>
+      <div id="featuredGrid" class="grid grid-4">
+        <!-- محصولات توسط JS وارد می‌شوند -->
+      </div>
+    </section>
+
+    <!-- Brand story -->
+    <section class="section brand-story">
+      <h2 class="section-title">داستان برند</h2>
+      <div class="story glass">
+        <p>
+          عطرینه ترکیبی از هنر، طراحی و عطرسازی سنتی است. شیشه‌های ما با نور نئونی نمایش داده می‌شوند تا جلوهٔ لوکس و معاصر را منتقل کنند.
+          تمرکز روی کیفیت نت‌ها و تجربهٔ باز کردن بسته‌بندی باعث شده تا مشتریان ایرانی ما عاشق محصولات شوند.
+        </p>
+        <a href="about.html" class="btn outline">بیشتر دربارهٔ ما</a>
+      </div>
+    </section>
+
+    <!-- Newsletter / CTA -->
+    <section class="section subscribe">
+      <div class="subscribe-card glass">
+        <h3>از جدیدترین‌ها باخبر شوید</h3>
+        <p>ایمیل خود را وارد کنید تا از تخفیف‌ها و محصولات جدید باخبر شوید (فقط رابط کاربری).</p>
+        <form id="subscribeForm" class="subscribe-form" onsubmit="return false;">
+          <input id="subscribeEmail" type="email" placeholder="ایمیل شما" aria-label="ایمیل">
+          <button class="btn primary" id="subscribeBtn">عضویت</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-about">
+        <img src="assets/images/logo.svg" alt="لوگو عطرینه" class="logo small">
+        <p>© 2025 عطرینه — خرید عطر لوکس با طعم ایرانی. میزبانی آسان روی GitHub Pages.</p>
+      </div>
+      <div class="footer-links">
+        <a href="products.html">فروشگاه</a>
+        <a href="about.html">درباره ما</a>
+        <a href="contact.html">تماس</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- اسکریپت‌ها -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

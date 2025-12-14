@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>فروشگاه — عطرینه</title>
+  <meta name="description" content="فروشگاه عطرینه — مرور کامل محصولات، فیلترها و شبکهٔ محصول با طراحی نئون و گلاس‌موریسم." />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header (مشابه index) -->
+  <header class="site-header small">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="عطرینه">
+        <img src="assets/images/logo.svg" alt="لوگو عطرینه" class="logo">
+        <span class="brand-text">عطرینه</span>
+      </a>
+
+      <nav class="main-nav" role="navigation" aria-label="منوی اصلی">
+        <a href="index.html">خانه</a>
+        <a href="products.html" aria-current="page">فروشگاه</a>
+        <a href="about.html">درباره ما</a>
+        <a href="contact.html">تماس</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="cart-btn" href="cart.html" aria-label="سبد خرید">
+          🛒 <span id="cartCount" class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="section">
+      <div class="toolbar glass">
+        <div class="searchbar">
+          <input id="searchInput" type="search" placeholder="جستجو در محصولات..." aria-label="جستجو محصولات">
+        </div>
+        <div class="filters">
+          <select id="categoryFilter" aria-label="فیلتر دسته">
+            <option value="all">همه دسته‌ها</option>
+            <option value="floral">گلی</option>
+            <option value="woody">چوبی</option>
+            <option value="fresh">خنک</option>
+            <option value="oriental">شرقی</option>
+          </select>
+          <select id="sortSelect" aria-label="مرتب‌سازی">
+            <option value="popular">پرفروش</option>
+            <option value="price-asc">قیمت: کم به زیاد</option>
+            <option value="price-desc">قیمت: زیاد به کم</option>
+          </select>
+        </div>
+      </div>
+
+      <h2 class="section-title">همهٔ عطرها</h2>
+      <div id="productsGrid" class="grid grid-4">
+        <!-- محصولات با JS -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-about">
+        <img src="assets/images/logo.svg" alt="لوگو عطرینه" class="logo small">
+        <p>© 2025 عطرینه</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>تسویه‌حساب — عطرینه</title>
+  <meta name="description" content="صفحهٔ تسویه‌حساب — فرم سفارش و اطلاعات ارسال (رابط کاربری، بدون پردازش واقعی)." />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header small">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/images/logo.svg" alt="لوگو عطرینه" class="logo">
+        <span class="brand-text">عطرینه</span>
+      </a>
+      <nav class="main-nav" role="navigation" aria-label="منوی اصلی">
+        <a href="index.html">خانه</a>
+        <a href="products.html">فروشگاه</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="section">
+      <h2 class="section-title">اطلاعات سفارش و پرداخت</h2>
+      <div class="checkout-grid glass">
+        <form id="checkoutForm" class="checkout-form" novalidate>
+          <label>نام و نام خانوادگی
+            <input type="text" id="fullName" required placeholder="مثلاً: علی رضائی">
+          </label>
+          <label>تلفن همراه
+            <input type="tel" id="phone" required placeholder="09xxxxxxxx">
+          </label>
+          <label>آدرس تحویل
+            <textarea id="address" rows="4" required placeholder="آدرس کامل پستی"></textarea>
+          </label>
+
+          <div class="payment-methods">
+            <h4>روش پرداخت (شبیه‌سازی)</h4>
+            <label><input type="radio" name="payment" value="cod" checked> پرداخت در محل</label>
+            <label><input type="radio" name="payment" value="card"> پرداخت آنلاین (شبیه‌سازی)</label>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn primary">ثبت سفارش</button>
+            <a class="btn outline" href="cart.html">بازگشت به سبد</a>
+          </div>
+        </form>
+
+        <aside class="order-summary">
+          <h3>خلاصه سفارش</h3>
+          <div id="checkoutSummary" class="checkout-summary">
+            <!-- جمع توسط cart.js -->
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-about">
+        <img src="assets/images/logo.svg" alt="لوگو عطرینه" class="logo small">
+        <p>© 2025 عطرینه</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // نمایش خلاصه سفارش در صفحه تسویه
+      main.renderCheckoutSummary();
+      // اعتبارسنجی ساده فرم
+      const form = document.getElementById('checkoutForm');
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!form.checkValidity()) {
+          alert('لطفاً تمامی فیلدهای مورد نیاز را تکمیل کنید.');
+          return;
+        }
+        // شبیه‌سازی ثبت سفارش
+        alert('سفارش شما با موفقیت ثبت شد (شبیه‌سازی).');
+        cart.clear();
+        window.location.href = 'index.html';
+      });
+    });
+  </script>
+</body>
+</html>

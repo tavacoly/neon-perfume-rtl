@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>جزئیات محصول — عطرینه</title>
+  <meta name="description" content="صفحهٔ جزئیات محصول — عطرینه. نمایش گالری، توضیحات، نت‌ها و افزودن به سبد (فرانت‌اند)." />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header small">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/images/logo.svg" alt="لوگو عطرینه" class="logo">
+        <span class="brand-text">عطرینه</span>
+      </a>
+      <nav class="main-nav" role="navigation" aria-label="منوی اصلی">
+        <a href="index.html">خانه</a>
+        <a href="products.html">فروشگاه</a>
+        <a href="about.html">درباره ما</a>
+      </nav>
+      <div class="header-actions">
+        <a class="cart-btn" href="cart.html">🛒 <span id="cartCount" class="cart-count">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section id="productDetail" class="product-detail section">
+      <!-- توسط JS رندر می‌شود -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-about">
+        <img src="assets/images/logo.svg" alt="لوگو عطرینه" class="logo small">
+        <p>© 2025 عطرینه</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    // صفحه جزئیات محصول: main.js شامل تابع renderProductDetail خواهد بود
+    document.addEventListener('DOMContentLoaded', () => {
+      main.renderProductDetailFromQuery();
+    });
+  </script>
+</body>
+</html>
